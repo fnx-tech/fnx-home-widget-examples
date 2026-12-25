@@ -1,0 +1,35 @@
+{
+  "id": "exam-calendar-fenix-storage",
+  "name": {
+    "en": "Exam calendar (Fenix storage)",
+    "ar": "جدول الامتحانات (تخزين فينيكس)"
+  },
+  "author": "fnx-tech",
+  "sizes": [
+    {
+      "w": 2,
+      "h": 2
+    },
+    {
+      "w": 4,
+      "h": 2
+    },
+    {
+      "w": 4,
+      "h": 4
+    }
+  ],
+  "outside": [
+    {
+      "address": "https://data.fnx.tools",
+      "reason": {
+        "en": "Reads the exam list from the author's Fenix Space.",
+        "ar": "يقرأ قائمة الامتحانات من مساحة فينيكس الخاصة بصاحب البطاقة."
+      },
+      "when": "When the widget opens and when the data address is saved."
+    }
+  ],
+  "storage": "fenix",
+  "version": "1.0.0",
+  "entry": "dist/widget.js"
+}

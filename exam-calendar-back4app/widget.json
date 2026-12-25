@@ -1,0 +1,35 @@
+{
+  "id": "exam-calendar-back4app",
+  "name": {
+    "en": "Exam calendar (Back4App)",
+    "ar": "جدول الامتحانات (Back4App)"
+  },
+  "author": "fnx-tech",
+  "sizes": [
+    {
+      "w": 2,
+      "h": 2
+    },
+    {
+      "w": 4,
+      "h": 2
+    },
+    {
+      "w": 4,
+      "h": 4
+    }
+  ],
+  "outside": [
+    {
+      "address": "https://parseapi.back4app.com",
+      "reason": {
+        "en": "Reads the exam rows from the author's Back4App class.",
+        "ar": "يقرأ صفوف الامتحانات من فئة Back4App الخاصة بصاحب البطاقة."
+      },
+      "when": "When the widget opens and when the data address is saved."
+    }
+  ],
+  "storage": "own",
+  "version": "1.0.0",
+  "entry": "dist/widget.js"
+}

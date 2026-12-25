@@ -1,0 +1,35 @@
+{
+  "id": "exam-calendar-github-file",
+  "name": {
+    "en": "Exam calendar (GitHub file)",
+    "ar": "جدول الامتحانات (ملف على GitHub)"
+  },
+  "author": "fnx-tech",
+  "sizes": [
+    {
+      "w": 2,
+      "h": 2
+    },
+    {
+      "w": 4,
+      "h": 2
+    },
+    {
+      "w": 4,
+      "h": 4
+    }
+  ],
+  "outside": [
+    {
+      "address": "https://raw.githubusercontent.com",
+      "reason": {
+        "en": "Reads the exam list from the author's exams.json file on GitHub.",
+        "ar": "يقرأ قائمة الامتحانات من ملف exams.json الخاص بصاحب البطاقة على GitHub."
+      },
+      "when": "When the widget opens and when the data address is saved."
+    }
+  ],
+  "storage": "own",
+  "version": "1.0.0",
+  "entry": "dist/widget.js"
+}

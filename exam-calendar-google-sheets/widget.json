@@ -1,0 +1,43 @@
+{
+  "id": "exam-calendar-google-sheets",
+  "name": {
+    "en": "Exam calendar (Google Sheets)",
+    "ar": "جدول الامتحانات (جداول بيانات Google)"
+  },
+  "author": "fnx-tech",
+  "sizes": [
+    {
+      "w": 2,
+      "h": 2
+    },
+    {
+      "w": 4,
+      "h": 2
+    },
+    {
+      "w": 4,
+      "h": 4
+    }
+  ],
+  "outside": [
+    {
+      "address": "https://script.google.com",
+      "reason": {
+        "en": "Starts the request for the exam rows to the author's Google Apps Script web app.",
+        "ar": "يبدأ طلب صفوف الامتحانات من تطبيق ويب Google Apps Script الخاص بصاحب البطاقة."
+      },
+      "when": "When the widget opens and when the data address is saved."
+    },
+    {
+      "address": "https://script.googleusercontent.com",
+      "reason": {
+        "en": "Google passes the web app's reply on from this address, so the rows are read from here.",
+        "ar": "تمرّر Google رد تطبيق الويب من هذا العنوان، ولذلك تُقرأ الصفوف منه."
+      },
+      "when": "When the widget opens and when the data address is saved."
+    }
+  ],
+  "storage": "own",
+  "version": "1.0.0",
+  "entry": "dist/widget.js"
+}

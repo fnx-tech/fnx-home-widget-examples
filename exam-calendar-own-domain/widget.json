@@ -1,0 +1,35 @@
+{
+  "id": "exam-calendar-own-domain",
+  "name": {
+    "en": "Exam calendar (own domain)",
+    "ar": "جدول الامتحانات (نطاقك الخاص)"
+  },
+  "author": "fnx-tech",
+  "sizes": [
+    {
+      "w": 2,
+      "h": 2
+    },
+    {
+      "w": 4,
+      "h": 2
+    },
+    {
+      "w": 4,
+      "h": 4
+    }
+  ],
+  "outside": [
+    {
+      "address": "https://exams.example.com",
+      "reason": {
+        "en": "Reads the exam records from the author's own PocketBase server. Replace this placeholder with your address.",
+        "ar": "يقرأ سجلات الامتحانات من خادم PocketBase الخاص بصاحب البطاقة. استبدل هذا العنوان التجريبي بعنوانك."
+      },
+      "when": "When the widget opens and when the data address is saved."
+    }
+  ],
+  "storage": "own",
+  "version": "1.0.0",
+  "entry": "dist/widget.js"
+}

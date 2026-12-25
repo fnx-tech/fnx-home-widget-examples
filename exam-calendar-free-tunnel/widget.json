@@ -1,0 +1,35 @@
+{
+  "id": "exam-calendar-free-tunnel",
+  "name": {
+    "en": "Exam calendar (free tunnel)",
+    "ar": "جدول الامتحانات (نفق مجاني)"
+  },
+  "author": "fnx-tech",
+  "sizes": [
+    {
+      "w": 2,
+      "h": 2
+    },
+    {
+      "w": 4,
+      "h": 2
+    },
+    {
+      "w": 4,
+      "h": 4
+    }
+  ],
+  "outside": [
+    {
+      "address": "https://my-machine.my-tailnet.ts.net",
+      "reason": {
+        "en": "Reads the exam records from the author's own PocketBase server behind a free tunnel. Replace this placeholder with your address.",
+        "ar": "يقرأ سجلات الامتحانات من خادم PocketBase الخاص بصاحب البطاقة خلف نفق مجاني. استبدل هذا العنوان التجريبي بعنوانك."
+      },
+      "when": "When the widget opens and when the data address is saved."
+    }
+  ],
+  "storage": "own",
+  "version": "1.0.0",
+  "entry": "dist/widget.js"
+}

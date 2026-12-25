@@ -1,0 +1,18 @@
+{
+  "title": "Exam calendar",
+  "settings": "Settings",
+  "dataAddress": "Data address",
+  "save": "Save",
+  "course": "Course",
+  "date": "Date",
+  "time": "Time",
+  "hall": "Hall",
+  "loading": "Loading…",
+  "needAddress": "Open Settings and enter the data address to show the exams.",
+  "loadFailed": "The exams could not be loaded. Check the data address in Settings.",
+  "notAList": "The address answered, but not with an exam list. Check that the data address is the exams address in Settings.",
+  "lastCopy": "Showing the last saved copy; it may be out of date.",
+  "noExams": "No upcoming exams.",
+  "appId": "Application ID",
+  "restKey": "REST API key"
+}
